@@ -34,12 +34,6 @@ I approach platform engineering with a focus on maintainability, scalability, te
 | Operations | Middleware platforms, incident analysis, service continuity, and problem solving |
 | Technical governance | Standards, implementation guidelines, solution design, and continuous improvement |
 
-## Career focus
-
-- **Senior Platform Specialist** - platform strategy, observability modernization, technical standards, and reusable architecture components.
-- **DevOps Applications Analyst** - observability solutions, operational automation, platform administration, and high-complexity incident analysis.
-- **GTI Middleware Services Analyst** - middleware operations, containerized application deployments, automation, reporting, and service continuity.
-
 ## Observability stack
 
 ```text
@@ -62,19 +56,6 @@ automation | reusable components | technical standards | operational continuity
 - **Automation:** Python, Bash, Ansible
 - **Platforms and delivery:** Azure, Azure DevOps, Jenkins, middleware, containers
 - **Practices:** solution design, monitoring architecture, technical governance, platform optimization, incident resolution
-
-## Credentials
-
-- Microsoft Azure Fundamentals (AZ-900)
-- Scrum Foundation
-- Technology in Data Systematization - in progress
-- Technical degree in Information Systems Programming
-
-## Public project roadmap
-
-- **Observability Lab** - reproducible examples for metrics, logs, traces, dashboards, and alerting.
-- **OpenTelemetry Collector Configs** - documented and validated telemetry pipeline patterns.
-- **Operations Automation** - safe, reusable Python, Bash, and Ansible utilities.
 
 ## Engineering principles
 
