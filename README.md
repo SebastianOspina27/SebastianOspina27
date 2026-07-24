@@ -1,79 +1,89 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Sebastian Ospina — DevOps, Observability and Automation" width="100%">
+  <img src="./assets/header.svg" alt="Juan Sebastian Ospina Gomez - Observability Engineer and Senior Platform Specialist" width="100%">
 </p>
 
 <p align="center">
-  Building reliable automation, practical telemetry, and maintainable operational tooling.
+  Observability engineer with 5+ years of experience modernizing enterprise platforms,
+  automating operations, and turning telemetry into actionable information.
 </p>
 
 <p align="center">
   <a href="https://opentelemetry.io/"><img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-111827?style=flat-square&logo=opentelemetry&logoColor=white"></a>
   <a href="https://grafana.com/"><img alt="Grafana" src="https://img.shields.io/badge/Grafana-111827?style=flat-square&logo=grafana&logoColor=F46800"></a>
   <a href="https://prometheus.io/"><img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-111827?style=flat-square&logo=prometheus&logoColor=E6522C"></a>
-  <a href="https://kubernetes.io/"><img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-111827?style=flat-square&logo=kubernetes&logoColor=326CE5"></a>
+  <a href="https://www.elastic.co/"><img alt="Elastic Stack" src="https://img.shields.io/badge/Elastic_Stack-111827?style=flat-square&logo=elastic&logoColor=00BFB3"></a>
   <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=FFD43B"></a>
-  <a href="https://learn.microsoft.com/powershell/"><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-111827?style=flat-square&logo=powershell&logoColor=5391FE"></a>
+  <a href="https://www.ansible.com/"><img alt="Ansible" src="https://img.shields.io/badge/Ansible-111827?style=flat-square&logo=ansible&logoColor=EE0000"></a>
+  <a href="https://azure.microsoft.com/"><img alt="Microsoft Azure" src="https://img.shields.io/badge/Azure-111827?style=flat-square&logo=microsoftazure&logoColor=0078D4"></a>
 </p>
 
-## About me
+## Professional profile
 
-I am a DevOps and observability engineer focused on making operations more visible, repeatable, and dependable. My work combines telemetry, automation, scripting, and platform engineering across Linux and Windows environments.
+I specialize in designing and evolving observability and automation solutions for enterprise platforms. My work connects technical strategy with day-to-day operations: defining monitoring standards, building reusable components, improving telemetry quality, and reducing manual work.
 
-- Designing observability pipelines for metrics, logs, and traces
-- Automating repeatable operational tasks and managed services
-- Building reusable tooling with Python, Bash, and PowerShell
-- Treating dashboards, alerts, infrastructure, and telemetry as code
-- Creating secure CI/CD workflows and API integrations
+I approach platform engineering with a focus on maintainability, scalability, technical governance, and measurable operational value.
 
-## Technical focus
+## Core expertise
 
-| Area | Technologies |
+| Area | Focus |
 | --- | --- |
-| Observability | OpenTelemetry, Grafana, Prometheus, Loki, Tempo, Elastic Stack |
-| Platforms | Kubernetes, Docker, Linux, Windows |
-| Automation | Python, Bash, PowerShell, APIs |
-| Delivery | GitHub Actions, Azure DevOps |
-| Infrastructure | Terraform, YAML, infrastructure as code |
+| Observability engineering | Metrics, logs, traces, dashboards, alerting, data acquisition, and event characterization |
+| Platform evolution | Technical strategy, modernization, reusable components, maintainability, and scalability |
+| Monitoring architecture | OpenTelemetry, Grafana, Prometheus, Loki, Tempo, and Elastic Stack |
+| Automation | Python, Bash, Ansible, Jenkins, APIs, Azure, and Azure DevOps |
+| Operations | Middleware platforms, incident analysis, service continuity, and problem solving |
+| Technical governance | Standards, implementation guidelines, solution design, and continuous improvement |
 
-## What I build
+## Career focus
+
+- **Senior Platform Specialist** - platform strategy, observability modernization, technical standards, and reusable architecture components.
+- **DevOps Applications Analyst** - observability solutions, operational automation, platform administration, and high-complexity incident analysis.
+- **GTI Middleware Services Analyst** - middleware operations, containerized application deployments, automation, reporting, and service continuity.
+
+## Observability stack
 
 ```text
-Telemetry sources
-      │
-      ▼
-OpenTelemetry Collector
-      │
-      ├── Metrics ──► Prometheus ──► Grafana
-      ├── Logs ─────► Loki / Elastic Stack
-      └── Traces ───► Tempo
+Applications and platforms
+           |
+           v
+Telemetry and event acquisition
+           |
+           +-- Metrics --> Prometheus --> Grafana
+           +-- Logs ----> Loki / Elasticsearch / Logstash / Kibana
+           +-- Traces --> OpenTelemetry --> Tempo
 
-Automation: Python · Bash · PowerShell · GitHub Actions
-Platforms:  Kubernetes · Linux · Windows
+Engineering foundations:
+automation | reusable components | technical standards | operational continuity
 ```
 
-## Featured work
+## Tools and technologies
 
-> These projects are being prepared as documented, reproducible, and security-conscious public examples.
+- **Observability:** OpenTelemetry, Grafana, Prometheus, Loki, Tempo, Elasticsearch, Logstash, Kibana
+- **Automation:** Python, Bash, Ansible
+- **Platforms and delivery:** Azure, Azure DevOps, Jenkins, middleware, containers
+- **Practices:** solution design, monitoring architecture, technical governance, platform optimization, incident resolution
 
-- **Observability Lab** — metrics, logs, traces, dashboards, and alerting in a reproducible environment.
-- **DevOps Toolkit** — reviewed operational utilities for Linux and Windows.
-- **OpenTelemetry Collector Configs** — validated Collector patterns with safe example configurations.
+## Credentials
 
-## GitHub activity
+- Microsoft Azure Fundamentals (AZ-900)
+- Scrum Foundation
+- Technology in Data Systematization - in progress
+- Technical degree in Information Systems Programming
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SebastianOspina27&show_icons=true&hide_border=true&bg_color=00000000&title_color=56D4DD&text_color=8B949E&icon_color=77E39A&rank_icon=github" alt="Sebastian Ospina GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SebastianOspina27&layout=compact&hide_border=true&bg_color=00000000&title_color=56D4DD&text_color=8B949E&langs_count=6" alt="Most used languages">
-</p>
+## Public project roadmap
+
+- **Observability Lab** - reproducible examples for metrics, logs, traces, dashboards, and alerting.
+- **OpenTelemetry Collector Configs** - documented and validated telemetry pipeline patterns.
+- **Operations Automation** - safe, reusable Python, Bash, and Ansible utilities.
 
 ## Engineering principles
 
+- Turn operational data into clear, actionable information.
 - Automate repeatable work and document the exceptions.
-- Prefer secure defaults and least-privilege permissions.
-- Validate configuration before deployment.
-- Keep examples reproducible, observable, and safe to reuse.
-- Explain assumptions, operational risks, and rollback paths.
+- Design reusable components instead of isolated fixes.
+- Prefer secure defaults, technical standards, and maintainable solutions.
+- Validate changes and preserve operational continuity.
 
 ## Connect
 
-Open an issue or start a discussion in one of my public repositories, or connect with me through [GitHub](https://github.com/SebastianOspina27).
+Connect with me through [GitHub](https://github.com/SebastianOspina27).
